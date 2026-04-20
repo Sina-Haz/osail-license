@@ -1,5 +1,7 @@
 # OSAIL v1.0 — Open Source AI-Aware License
 
+[![License: OSAIL](https://img.shields.io/badge/License-OSAIL%20v1.0-blue.svg)](https://github.com/Sina-Haz/osail-license)
+
 Free to use, modify, and distribute. One added rule: **commercial AI training requires permission**.
 
 ## What is OSAIL?
